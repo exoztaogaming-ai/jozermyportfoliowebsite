@@ -1,0 +1,314 @@
+
+body {
+    font-family: 'Courier New', Courier, monospace, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #334155;
+    background-color: #f1f5f9; /* Slate tech background */
+    font-size: 12pt; 
+}
+
+/* Header styled as an outer box with double amber-gold underlines */
+header {
+    background-color: #1e293b; /* Charcoal block */
+    color: #ffffff;
+    text-align: center;
+    margin: 0;
+    border-top: 30px solid #1e293b;
+    border-bottom: 25px solid #1e293b;
+    border-left: 10px solid #d97706; /* Left accent bar */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26pt; 
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0 0 0;
+    font-size: 11pt;
+    color: #fbbf24; /* Bright amber code font */
+}
+
+/* Navigation bar styled as a modern dark horizontal strip */
+nav {
+    background-color: #0f172a;
+    text-align: center;
+    margin: 0;
+    border-top: 12px solid #0f172a;
+    border-bottom: 12px solid #0f172a;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 10pt;
+    margin: 0 20px;
+    display: inline-block;
+    border: 2px solid transparent;
+}
+
+nav a:hover {
+    color: #fbbf24;
+    border: 2px dashed #fbbf24; /* Dotted accent hover frame */
+    background-color: #1e293b;
+}
+
+/* INCREASED CONTAINER WIDTH: Expanded from 80% to 96% for a much wider box layout */
+main {
+    display: block;
+    width: 96%; 
+    margin: 40px auto;
+}
+
+/* Sections styled as isolated cards with distinct inset borders for text spacing */
+section {
+    background-color: #ffffff;
+    margin-bottom: 45px;
+    border: 1px solid #cbd5e1;
+    border-top: 6px solid #d97706; /* Solid amber header line */
+    border-radius: 4px; 
+    display: block;
+    
+    /* Using thick white solid borders to simulate layout padding safely */
+    border-bottom: 25px solid #ffffff;
+    border-left: 25px solid #ffffff;
+    border-right: 25px solid #ffffff;
+}
+
+h2 {
+    color: #1e293b;
+    font-size: 30px;
+    margin: 15px 0 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+p {
+    margin: 15px 0;
+    color: #475569;
+}
+
+strong {
+    color: #d97706; /* Amber highlights */
+}
+
+/* Image Showcase Frames styled with subtle background containment */
+.media-container {
+    text-align: center;
+    margin: 20px 0;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    border-top: 15px solid #f8fafc;
+    border-bottom: 15px solid #f8fafc;
+}
+
+img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border: 3px double #cbd5e1; /* Double framing layout around screenshots */
+}
+
+/* Bullet list alignments */
+ul {
+    margin: 15px 0 15px 30px;
+}
+
+li {
+    margin-bottom: 12px;
+    color: #475569;
+}
+
+/* Form structure with zero layout padding or gaps */
+form {
+    display: block;
+    margin: 15px 0 0 0;
+}
+
+.input-element-row {
+    margin-bottom: 20px;
+    display: block;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 11pt;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Input fields with internal spacing simulated using left/right border walls */
+input[type="text"], input[type="email"], textarea {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 2px;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 11pt;
+    box-sizing: border-box;
+    height: 42px;
+    
+    /* Simulates input field padding */
+    border-left: 12px solid #f8fafc;
+    border-right: 12px solid #f8fafc;
+}
+
+textarea {
+    height: 130px;
+    border-top: 10px solid #f8fafc;
+    border-bottom: 10px solid #f8fafc;
+}
+
+/* Dynamic input click focuses */
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: #d97706;
+    background-color: #ffffff;
+    outline: none;
+    border-left: 12px solid #ffffff;
+    border-right: 12px solid #ffffff;
+}
+
+textarea:focus {
+    border-top: 10px solid #ffffff;
+    border-bottom: 10px solid #ffffff;
+}
+
+/* Submit Action Button Box Wrapper */
+.button-wrapper-block {
+    margin-top: 25px;
+    display: block;
+}
+
+button {
+    width: 100%;
+    height: 48px;
+    background-color: #1e293b;
+    color: #ffffff;
+    border: 2px solid #d97706; /* Accent border line */
+    border-radius: 4px;
+    font-size: 11pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+button:hover {
+    background-color: #d97706;
+    color: #ffffff;
+    border-color: #1e293b;
+}
+
+/* Footer Container block stylized to match the dark charcoal tech header */
+footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    margin: 50px 0 0 0;
+    border-top: 25px solid #1e293b;
+    border-bottom: 25px solid #1e293b;
+    border-right: 10px solid #d97706; /* Right footer bar asset symmetry */
+    font-size: 10pt;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #94a3b8;
+    text-align: center;
+}
+
+footer strong {
+    color: #fbbf24;
+}
+
+
+/* Our team */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Monospace', 'Baskerville';
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+.cards {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 10px;                        
+    border: 8px solid black;                
+    padding: 25px;
+    background-color: #39FF88;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;   
+    align-items: center;            
+    text-align: center;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profile.photo {
+    flex-wrap: wrap;;
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    width: 100px;   
+    height: 100px;           
+    display: flex; 
+    align-items: center; 
+    justify-content: center;  
+    border-radius: 50%;       
+    overflow: hidden;         
+    background-color: #f0f2f5; 
+    border: 2px solid black ;
+}
+
+.profile.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         
+}
+
+.name {
+    color: #222;
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+}
+
+.role {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: blue;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.bio {
+    font-size: 0.85rem;
+    color: #555;
+    line-height: 1.45;
+}
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 1);
+}
